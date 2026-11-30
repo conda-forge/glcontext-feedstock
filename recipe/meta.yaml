@@ -1,5 +1,5 @@
 {% set name = "glcontext" %}
-{% set version = "3.1.0" %}
+{% set version = "3.2.0" %}
 
 package:
   name: {{ name|lower }}
@@ -7,7 +7,7 @@ package:
 
 source:
   url: https://github.com/moderngl/glcontext/archive/{{ version }}.tar.gz
-  sha256: dea6398cdf161ce02be442cd1bbb75cf8f4f7c3e09f803ebe6d516db5def68e9
+  sha256: 93427d131e44c2777b0e6aba2ff69b1a93f096a54a64e9580a05dd3a479bca88
 
 build:
   number: 0
